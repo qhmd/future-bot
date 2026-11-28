@@ -1,0 +1,7 @@
+node_modules/
+client/dist-local/
+.bun-cache/
+*.db-shm
+*.db-wal
+backup-appdb-*/
+audits/

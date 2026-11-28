@@ -1,0 +1,8 @@
+{
+  "runtime": "typescript",
+  "platformVersion": 29,
+  "entry": "client/dist/index.html",
+  "name": "FutureSol Bot",
+  "slug": "futuresol-bot",
+  "managedCronJobs": ["futuresol-dryrun-refresh-15m", "futuresol-wide-advance-5m"]
+}
